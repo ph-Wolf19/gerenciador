@@ -1,0 +1,34 @@
+@media (max-width: 480px) {
+    .cabecalho {
+        height: 100px;
+    }
+
+    .botoes {
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        align-items: center;
+    }
+
+    .btn-adicionar, .btn-excluir, .btn-concluir {
+        width: 80%;
+        font-size: 14px;
+        padding: 8px 0;
+    }
+
+    #listaTarefas {
+        max-width: 90%;
+        margin-top: 20px;
+    }
+
+    #listaTarefas li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .rodape {
+        font-size: 12px;
+        padding: 5px 0;
+    }
+}

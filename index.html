@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Tarefas</title>
+
+    <link rel="stylesheet" href="./src/css/estilos.css">
+    <link rel="stylesheet" href="./src/css/reset.css">
+    <link rel="stylesheet" href="./src/css/responsivo.css">
+</head>
+
+<body>
+    <header class="cabecalho">
+        <img src="./src/imagens/width_550.png" alt="Logo do Gerenciador de Tarefas" />
+    </header>
+    <div class="botoes">
+        <button class="btn-adicionar" id="adicionar">Adicionar Tarefa</button>
+        <button class="btn-excluir" id="excluir">Excluir Tarefa</button>
+        <button class="btn-concluir" id="concluir">Concluir Tarefa</button>
+    </div>
+
+    <div id="caixaEntrada">
+        <input type="text" id="inputTarefa" placeholder="Digite a tarefa">
+        <button id="btnSalvar">Salvar</button>
+        <button id="btnCancelar">Cancelar</button>
+        <select id="selectImportancia">
+            <option value="baixa">😊 Baixa</option>
+            <option value="media">⚡ Média</option>
+            <option value="alta">🔥 Alta</option>
+        </select>
+    </div>
+
+    <div>
+        <ul id="listaTarefas"></ul>
+    </div>
+
+    <footer class="rodape">@2025 - Todos os direitos reservados</footer>
+    <script src="./JS/index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,66 @@
+.cabecalho {
+   
+    justify-content: center;
+    display: flex; 
+    height: 150px;
+    background-color: #f8efe6;
+}
+
+.botoes {
+    border: none;
+    display: flex;
+    justify-content: center;
+    margin-top: 70px;
+    gap: 100px;
+    margin-bottom: 30px;
+}
+
+.btn-adicionar, .btn-excluir, .btn-concluir {
+    background-color: #f8efe6;
+    border: 2px solid #000;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#caixaEntrada {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff;
+  padding: 20px;
+  border: 2px solid #333;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+#listaTarefas {
+  margin-top: 30px;
+  list-style: none;
+  padding: 0;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+#listaTarefas li {
+  display: flex;
+  justify-content: space-between; /* texto à esquerda, emoji à direita */
+  align-items: center;
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+.rodape {
+  position: fixed;    /* fixa no lugar */
+  bottom: 0;          /* cola na parte de baixo */
+  left: 0;
+  width: 100%;        /* ocupa toda a largura */
+  text-align: center; /* centraliza o texto */
+  background: #f8efe6;
+  padding: 10px;
+
+}
